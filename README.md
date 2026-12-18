@@ -57,6 +57,7 @@ I build software, design automated verification harnesses to try to break it, ev
 | [**CTF Evaluation Methodology**](https://github.com/Shoaib-Bin-Rashid/ctf-evaluation-methodology) | Evaluation Engineering | Python, Pytest, CI | Bridges CTF problem setting to AI evaluation: 6-dimension anti-AI rubric, difficulty calibration stats, dual-control harness (**42 tests passing**) |
 | [**Agent Powerpack Skills**](https://github.com/Shoaib-Bin-Rashid/agent-powerpack-skills) | AI Engineering Workflows | Bash, Markdown, Multi-Agent Specs | `/teamform` parallel write-isolated orchestration and `/hard-review` read-only adversarial code audit against Git baselines |
 | [**Engineering Articles**](https://github.com/Shoaib-Bin-Rashid/engineering-articles) | Technical Writing & Research | Markdown | **6 evidence-backed technical articles** + DNS Data Exfiltration reproducibility & data-leakage audit brief |
+| [**Engineering Design & Debugging Lab**](https://github.com/Shoaib-Bin-Rashid/engineering-design-and-debugging-lab) | System Design & Debugging | Python, Mermaid, Pytest, CI | **12 System Design ADRs** (Mermaid + SLOs + failure tables) + **15 executable debugging/postmortem labs** (**46 tests passing**) |
 
 ### Additional Security & Engineering Tooling
 - [**ReconXploit**](https://github.com/Shoaib-Bin-Rashid/ReconXploit) — 7-phase FastAPI + React + CLI reconnaissance automation platform
