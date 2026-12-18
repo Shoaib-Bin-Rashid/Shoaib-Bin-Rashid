@@ -48,7 +48,7 @@ I build software, design automated verification harnesses to try to break it, ev
 
 | Repository | Domain | Stack | Verified Highlights |
 | :--- | :--- | :--- | :--- |
-| [**CodeJudge-Lab**](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) | AI Code Evaluation Benchmark | Python, C++17, TypeScript, Docker, CI | **45 original tasks**, **368 automated tests**, **90 candidate implementations** (135/135 discriminative runs verified), rubrics & failure analyses |
+| [**CodeJudge-Lab**](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) | AI Code Evaluation Benchmark | Python, C++17, TypeScript, Docker, CI | **`v1.1.0`**: **50 original tasks**, **412 tests + 20 calibration meta-tests**, **100 candidates** (`150/150` runs verified), Cohen's kappa / QWK / Krippendorff's alpha & bias auditor |
 | [**SQL-Systems-Eval-Lab**](https://github.com/Shoaib-Bin-Rashid/sql-systems-eval-lab) | SQL & Data Integrity Eval | SQL, SQLite, Python, Pytest, CI | **15 SQL tasks** (`49` assertions, `31/31` pytest): joins, NULL traps, `EXPLAIN` covering indexes, ACID transfers, multi-tenant SQLi guards |
 | [**QA Acceptance Lab**](https://github.com/Shoaib-Bin-Rashid/qa-acceptance-lab) | QA & Regression Verification | Python, WSGI, Gherkin, Pytest, CI | **54 Gherkin-mapped tests** + deterministic mutation runner catching **15/15 (100%)** injected functional & security regressions |
 | [**ML Leakage Audit Kit**](https://github.com/Shoaib-Bin-Rashid/ml-leakage-audit-kit) | ML Evaluation Integrity | Python (pure stdlib), Pytest, CI | `dropna()` selection-bias auditor, metadata leakage detector, predictor-group K-fold, ECE/Brier calibration collapse guard, SHA-256 manifests (**58 tests passing**) |
@@ -57,7 +57,7 @@ I build software, design automated verification harnesses to try to break it, ev
 | [**CTF Evaluation Methodology**](https://github.com/Shoaib-Bin-Rashid/ctf-evaluation-methodology) | Evaluation Engineering | Python, Pytest, CI | Bridges CTF problem setting to AI evaluation: 6-dimension anti-AI rubric, difficulty calibration stats, dual-control harness (**42 tests passing**) |
 | [**Agent Powerpack Skills**](https://github.com/Shoaib-Bin-Rashid/agent-powerpack-skills) | AI Engineering Workflows | Bash, Markdown, Multi-Agent Specs, CI | **`v1.0.0` release**: 6 cross-harness skills (`/teamform`, `/hard-review`, `/ctf-author`, `/ctf-verify`, `/karpathy`, `/apple-design`), **47/47 installer & schema checks passing** |
 | [**Engineering Articles**](https://github.com/Shoaib-Bin-Rashid/engineering-articles) | Technical Writing & Research | Markdown | **6 evidence-backed technical articles** + DNS Data Exfiltration reproducibility & data-leakage audit brief |
-| [**Engineering Design & Debugging Lab**](https://github.com/Shoaib-Bin-Rashid/engineering-design-and-debugging-lab) | System Design & Debugging | Python, Mermaid, Pytest, CI | **12 System Design ADRs** (Mermaid + SLOs + failure tables) + **15 executable debugging/postmortem labs** (**46 tests passing**) |
+| [**Engineering Design & Debugging Lab**](https://github.com/Shoaib-Bin-Rashid/engineering-design-and-debugging-lab) | System Design, Debugging & DSA | Python, Mermaid, Pytest, CI | **`v1.1.0`**: **12 System Design ADRs** (Mermaid + SLOs) + **15 executable debugging labs** + **14-topic differential-tested DSA oracle** (**60 tests passing**) |
 
 ### Additional Security & Engineering Tooling
 - [**ReconXploit**](https://github.com/Shoaib-Bin-Rashid/ReconXploit) — 7-phase FastAPI + React + CLI reconnaissance automation platform
