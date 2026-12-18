@@ -1,13 +1,15 @@
 <div align="center">
 
-<!-- Dynamic Typing Banner -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=true&width=750&height=80&lines=Shoaib+Bin+Rashid+%7C+R3D_XplOiT;Junior+VAPT+Engineer+%E2%80%A2+eJPT+Certified)](https://github.com/Shoaib-Bin-Rashid)
+# Shoaib Bin Rashid (`R3D_XplOiT`)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0a2a4a,100:00D4FF&height=180&section=header&text=Penetration%20Tester%20%7C%20Security%20Researcher&fontSize=26&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=Breaking%20things%20to%20build%20them%20back%20stronger&descAlignY=65&descSize=14" width="100%"/>
+**Software Engineer | AI Code Evaluation, Test Automation & Application Security**
 
-<!-- Profile Views + Social Badges -->
+Final-Year CSE Undergraduate (RUET) · Junior VAPT Engineer @ Cyenetic Solutions Ltd. · General Secretary @ RUET Cyber Security Club
+
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Shoaib-Bin-Rashid&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS" alt="profile views"/>
+  <a href="https://shoaibbinrashid.dev">
+    <img src="https://img.shields.io/badge/Portfolio-shoaibbinrashid.dev-10B981?style=for-the-badge" alt="Portfolio"/>
+  </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/shoaib-bin-rashid">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -26,359 +28,79 @@
   </a>
 </p>
 
----
-
-**`Offensive security is not just about breaking things — it's about understanding how they break to build them back stronger.`**
-
 </div>
 
 ---
 
-## 🧠 About Me
+## Engineering Focus
 
-```bash
-$ whoami
-> Shoaib Bin Rashid | CTF Handle: R3D_XplOiT | Location: Dhaka, Bangladesh
+I build software, design automated verification harnesses to try to break it, evaluate competing implementations for subtle correctness and security defects, and document reproducible engineering findings.
 
-$ cat profile.txt
-> Junior VAPT Engineer @ Cyenetic Solutions Ltd.
-> General Secretary @ RUET Cyber Security Club (Best Club in Bangladesh 2025)
-> eJPT Certified | 94% Score
-> 6th Place Worldwide — 07CTF 2025 (36-hour marathon)
-> 31,715+ lines of production security code
-> Training 400+ cybersecurity students
-> HackerOne Bug Hunt 2026 — Top 55 Finalist
-```
-
-I'm a **penetration tester, security tool builder, and CTF competitor** from Bangladesh. I work professionally as a **Junior VAPT Engineer** conducting web application and infrastructure security assessments for enterprise clients. I lead the **RUET Cyber Security Club** — awarded **Best Cyber Security Club in Bangladesh 2025** — and actively compete in national and international CTF competitions.
-
-I'm currently expanding into **Cloud Security (Azure)** and building toward my **PNPT → OSCP** certification path as part of a structured Career OS journey.
+- **AI Code Evaluation & Benchmarking:** Multi-language task authoring, reference implementations, discriminative test suites, grading rubrics, and subtle failure analysis (`Python`, `C++17`, `TypeScript`).
+- **QA & Test Automation:** Playwright + Pytest Page Object Model suites, exhaustive state-matrix testing, Gherkin acceptance specifications, and CI verification.
+- **Application Security (VAPT):** Part-time Junior VAPT Engineer conducting web, REST API, Android, and multi-tenant SaaS security assessments and remediation retesting.
+- **Systems & Product Engineering:** Native macOS utilities (`Objective-C`, `AppKit`, `IOKit`, `Swift 6`) and offline-first full-stack applications (`TypeScript`, `React`, `Next.js`, `PostgreSQL`).
+- **ML Security Research:** Undergraduate B.Sc. thesis auditing data leakage, selection bias, and adversarial robustness in DNS data exfiltration detection.
 
 ---
 
-## 🚀 Currently Learning & Building
+## Flagship Repositories
 
-<table>
-<tr>
-<td width="50%">
+| Repository | Domain | Stack | Verified Highlights |
+| :--- | :--- | :--- | :--- |
+| [**CodeJudge-Lab**](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) | AI Code Evaluation Benchmark | Python, C++17, TypeScript, Docker, CI | **30 original tasks**, **246 automated tests**, **60 candidate implementations** (90/90 discriminative runs verified), rubrics & failure analyses |
+| [**MacPulse**](https://github.com/Shoaib-Bin-Rashid/MacPulse) | Native macOS Utility | Objective-C, AppKit, IOKit, Universal DMG | Event-driven keep-awake utility; **3,840 power states verified**, **98 E2E checks**, 5,000-op concurrency stress test |
+| [**Security Reporting & QA Showcase**](https://github.com/Shoaib-Bin-Rashid/security-reporting-qa-showcase) | Security Reporting & QA | Python, CVSS v3.1, PDF Gen, Pytest | Client-sanitized VAPT reporting QA engine, CVSS v3.1 calculator, deduplicator, retest verifier, POM QA harness (**57 tests passing**) |
+| [**CTF Evaluation Methodology**](https://github.com/Shoaib-Bin-Rashid/ctf-evaluation-methodology) | Evaluation Engineering | Python, Pytest, CI | Bridges CTF problem setting to AI evaluation: 6-dimension anti-AI rubric, difficulty calibration stats, dual-control harness (**42 tests passing**) |
+| [**Agent Powerpack Skills**](https://github.com/Shoaib-Bin-Rashid/agent-powerpack-skills) | AI Engineering Workflows | Bash, Markdown, Multi-Agent Specs | `/teamform` parallel write-isolated orchestration and `/hard-review` read-only adversarial code audit against Git baselines |
+| [**Engineering Articles**](https://github.com/Shoaib-Bin-Rashid/engineering-articles) | Technical Writing & Research | Markdown | **6 evidence-backed technical articles** + DNS Data Exfiltration reproducibility & data-leakage audit brief |
 
-### 📡 Active Learning Path
-```
-✅ eJPT Certified (94%)
-🔄 Azure Fundamentals → AZ-900
-🔄 Cloud Security Architecture
-🔄 PowerShell for Security Automation
-🔄 Bash Scripting (Advanced Automation)
-⏳ PNPT — Target: 2026-2027
-⏳ OSCP — Target: 2027
-```
-
-</td>
-<td width="50%">
-
-### 🎯 2026 Goals
-```
-☁️  Cloud Security Proficiency (Azure)
-🛡️  Bug Bounty — Valid CVE Discovery
-🏆  CTF — Top 5 Worldwide
-📝  PNPT Certification
-🔧  Open Source Tool Releases
-📖  Security Research Publications
-```
-
-</td>
-</tr>
-</table>
+### Additional Security & Engineering Tooling
+- [**ReconXploit**](https://github.com/Shoaib-Bin-Rashid/ReconXploit) — 7-phase FastAPI + React + CLI reconnaissance automation platform
+- [**jwtXploit**](https://github.com/Shoaib-Bin-Rashid/jwtXploit) — Python JWT security testing CLI (`alg:none`, key confusion, header injection)
+- [**RsaXploit**](https://github.com/Shoaib-Bin-Rashid/RsaXploit) & [**CipherXploit**](https://github.com/Shoaib-Bin-Rashid/CipherXploit) — Automated cryptanalysis and cipher solving frameworks
+- [**PcapXploit**](https://github.com/Shoaib-Bin-Rashid/PcapXploit) & [**malware-analysis-copilot**](https://github.com/Shoaib-Bin-Rashid/malware-analysis-copilot) — Network forensics and static/behavioral binary triage tooling
 
 ---
 
-## 🏆 Key Achievements
+## Professional Experience & Research
 
-<div align="center">
-
-| 🌟 Achievement | 📅 Year | 🎖️ Recognition |
-|---|---|---|
-| **eJPT Certified** — 93% Score | 2026 | Industry-Recognized Pentesting Cert |
-| **HackerOne Bug Hunt** — Top 55 Finalist | Jan 2026 | Bug Bounty Community Bangladesh |
-| **General Secretary** — RUET CSC | 2026 | Leading 400+ member club |
-| **Best Cyber Security Club in Bangladesh** | 2025 | Phoenix Summit 2025 |
-| **07CTF 2025** — **6th Place Worldwide** | Sep 2025 | 36-hr marathon, First Blood |
-| **H4ckc0n CTF 2025** — **10th Place Worldwide** | Sep 2025 | International Competition |
-| **BrunnerCTF 2025** — **32nd / 1,158 Teams** | Sep 2025 | Top 2.7% Globally |
-| **DIU CyberCon National CTF** — **3rd Place** | 2025 | 120+ Teams National Finals |
-| **Al-Khwarizmi CTF (Prelims)** — **2nd Place** | Dec 2025 | Qualified for Finals |
-| **Certificate of Excellence** — RUET CSE Dept | 2025 | Outstanding National Representation |
-| **RUET Cyber Fest (Individual)** — **2nd Place** | Dec 2024 | University CTF |
-
-</div>
+- **Junior VAPT Engineer (Part-time) — Cyenetic Solutions Ltd.** *(Apr 2025 – Present)*
+  Completed 5+ client security assessments across web applications, REST APIs, Android apps, and browser environments; authored evidence-backed remediation reports and verified fixes via repeatable retesting.
+- **Cybersecurity Intern — G8ICT Limited** *(2026)*
+  Completed RUET industrial attachment within the internship and authored a security governance framework proposal informed by ISO/IEC 27001 and FAIR.
+- **Undergraduate ML Security Research — RUET CSE** *(Active B.Sc. Thesis; Progress Report Submitted)*
+  Audited **557,842 flow records** (`BCCC-CIC-Bell-DNS-2024`), exposed a **33.64% `dropna()` selection bias**, built 7 reproducible baseline pipelines with predictor-group cross-validation, and benchmarked edge feature budgets.
+- **General Secretary — RUET Cyber Security Club (RCSC)** *(Jan 2026 – Present)*
+  Directs workshops, national CTF teams, and technical problem setting; previously CTF & Training Programs Lead (2024–2025).
 
 ---
 
-## 💼 Professional Experience
+## Verified Certifications & Competitive Highlights
 
-### 🔐 Junior VAPT Engineer — Cyenetic Solutions Ltd. `2025–Present`
-
-Conducting comprehensive web application and infrastructure penetration testing for enterprise clients. Real-world assessments covering OWASP Top 10, API security, authentication flaws, and multi-tenant SaaS platforms.
-
-**Notable Engagements:**
-- **Vocabo.ai** — 6+ high/medium severity findings in authentication & authorization
-- **Muslim Browser (Android)** — Privacy controls, insecure storage, API communication audit
-- **BD SaaS Zone** — Tenant isolation, billing logic, API security on multi-tenant platform
-- **Qalbee** — Full-stack: web dashboard, backend APIs, Android app
-- **LikesAny** — Authentication flows & anti-automation controls
-
-**Tools Used:** Burp Suite Pro · Nmap · Wireshark · Custom Python Scripts · OWASP ZAP
+| Credential / Placement | Scope / Authority | Year |
+| :--- | :--- | :---: |
+| **INE Security eJPT — 93% Score** (`ID: 180648128`) | INE Security | 2026 |
+| **HackerOne Bug Hunt — Top 55 National Finalist** | HackerOne & BBCB (`R3D_XplOiT`) | 2026 |
+| **07CTF — 6th Place Worldwide** *(Team Placement)* | International (36h) | 2025 |
+| **H4ckc0n CTF — 10th Place Worldwide** *(Team Placement)* | International | 2025 |
+| **BrunnerCTF — 32nd / 1,158 Teams (Top 2.7%)** *(Team)* | International | 2025 |
+| **DIU CyberCon National CTF — 3rd Place** *(Team)* | National Finals (120+ Teams) | 2025 |
+| **RUET CSE Certificate of Excellence** | Dept. of CSE, RUET | 2025 |
 
 ---
 
-### General Secretary — RUET Cyber Security Club `2026–Present`
-
-Leading Bangladesh's **Best Cyber Security Club 2025** with 400+ members. Organizing national-level events, mentoring competitive CTF teams, and managing external partnerships.
-
-Previously: **CTF & Training Programs Lead** (2024–2025) — Designed curriculum, trained 400+ students, led team to multiple podium finishes.
-
----
-
-### CTF Problem Setter & Infra Manager — OSAM Matrix `2024–Present`
-
-Designed **29+ custom CTF challenges** across 8 categories. Deployed and managed **CTFd infrastructure with zero downtime** for RUET Cyber Fest 2025. Offering professional CTF hosting services.
-
----
-
-### Open Source Contributor — CyberPiT Inc. `2024–Present`
-
-Contributing to **VulnBook** — an intentionally vulnerable web application for Red/Blue Team training. Developing security challenges, vulnerability implementations, and training modules.
-
----
-
-## Featured Projects
-
-<div align="center">
-
-[![MAC Repo](https://github-readme-stats.vercel.app/api/pin/?username=Shoaib-Bin-Rashid&repo=malware-analysis-copilot&theme=github_dark&hide_border=true&border_radius=12&title_color=00D4FF&icon_color=00D4FF)](https://github.com/Shoaib-Bin-Rashid/malware-analysis-copilot)
-
-</div>
-
-### MAC — Malware Analysis Co-Pilot ⭐ `Production · 100+ Users`
-**Full-stack AI-powered malware analysis platform** — 31,715+ lines of production code
-
-- Multi-format static analysis (PE/ELF/Mach-O) · Entropy · String extraction · Import tables
-- AI threat assessment (0–100 risk score) · GROQ API · Natural language code explanation
-- VirusTotal integration — 70+ AV engines · Real-time threat intelligence
-- radare2 disassembly · C decompilation · Assembly reverse engineering
-- JWT auth · bcrypt · Rate limiting · RESTful API v1 & v2
-
-**Stack:** `Python 3.13` · `Flask` · `React 19` · `TypeScript` · `radare2` · `SQLAlchemy` · `PostgreSQL`
-
----
-
-### jwtXpl0iT — JWT Exploitation Framework
-**CLI-based JWT exploitation toolkit** — 7 attack methods · 748 lines of Python
-
-`Sig Bypass` · `Algorithm Confusion (RS256→HS256)` · `JWK/JKU Header Injection` · `KID Path Traversal` · `Weak Key Brute-force` · `CVE-2022-21449 (ES256 Psychic Sig)` · `RSA Keypair Gen`
-
----
-
-### CipherXploit — Automated Cryptography Solver
-**80+ cipher support** with multi-layer auto-detection for CTF crypto challenges.
-
-`Base64 Variants` · `ROT Family` · `Vigenère` · `Atbash` · `Batch Processing` · `Flag Extraction`
-
----
-
-### RSAXploit — RSA Cryptanalysis Framework
-**15+ RSA attack implementations** with automated attack prioritization.
-
-`Wiener's Attack` · `Coppersmith's` · `Fermat Factorization` · `Pollard's p-1` · `Hastad's Broadcast` · `FactorDB Integration`
-
----
-
-### PcapXploit — Network Forensics Automation
-**Automated PCAP analysis** for CTF network forensics. Attacker/victim IP detection · Auth extraction · CVE pattern matching.
-
----
-
-### GIFXploit — GIF Forensics & Steganography Tool
-**Advanced GIF analysis** — GCT/LCT extraction · Multi-frame LSB · OCR · Flag pattern matching.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Security & Pentesting
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596BE?style=for-the-badge&logo=metasploit&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-FF0000?style=for-the-badge&logo=ghidra&logoColor=white)
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-### Cloud & Infrastructure
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Web & Backend
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Shoaib-Bin-Rashid&show_icons=true&theme=github_dark&hide_border=true&border_radius=12&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&bg_color=0d1117&include_all_commits=true&count_private=true&rank_icon=github" height="180" alt="GitHub Stats"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shoaib-Bin-Rashid&layout=compact&theme=github_dark&hide_border=true&border_radius=12&title_color=00D4FF&text_color=c9d1d9&bg_color=0d1117&langs_count=8" height="180" alt="Top Languages"/>
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=Shoaib-Bin-Rashid&theme=github-dark-blue&hide_border=true&border_radius=12&ring=00D4FF&fire=FF6B35&currStreakLabel=00D4FF&sideLabels=00D4FF" alt="Streak Stats" width="600"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shoaib-Bin-Rashid&bg_color=0d1117&color=00D4FF&line=0a84ff&point=00D4FF&area=true&hide_border=true&radius=12" width="100%" alt="Contribution Graph"/>
-</div>
-
----
-
-## 🎯 CTF Competition Record
-
-<div align="center">
-
-```
-🌍 International Results
-┌─────────────────────────────┬──────────────────┬──────────────────────────┐
-│ Competition                 │ Position         │ Note                     │
-├─────────────────────────────┼──────────────────┼──────────────────────────┤
-│ 07CTF 2025                  │ 6th Worldwide    │ 36hr marathon, 1st Blood │
-│ H4ckc0n CTF 2025            │ 10th Worldwide   │ Global field             │
-│ BrunnerCTF 2025             │ 32nd / 1,158     │ Top 2.7% globally        │
-└─────────────────────────────┴──────────────────┴──────────────────────────┘
-
-🇧🇩 National Results
-┌─────────────────────────────┬──────────────────┬──────────────────────────┐
-│ Competition                 │ Position         │ Teams / Info             │
-├─────────────────────────────┼──────────────────┼──────────────────────────┤
-│ DIU CyberCon National CTF   │ 3rd Place        │ 120+ teams               │
-│ Al-Khwarizmi CTF (Prelims)  │ 2nd Place        │ Qualified for Finals     │
-│ BUP CTF 2025                │ 4th Place        │ National                 │
-│ CUET CTF 2025               │ 4th Place        │ University Teams         │
-│ UAP Cyber Siege (Prelims)   │ 7th Place        │ Qualified for Onsite     │
-│ MIST Hackathon CTF          │ 8th Place        │ Led first 2 hours        │
-│ BCS CTF (Finals)            │ 13th Place       │ 254 teams                │
-│ Phoenix Summit CTF          │ 15th Place       │ 272 teams / 718 players  │
-│ RUET Cyber Fest Individual  │ 2nd Place        │ University level         │
-└─────────────────────────────┴──────────────────┴──────────────────────────┘
-```
-
-**Team:** `RUET_OSAM_z3r0day` | **CTF Handle:** `R3D_XplOiT` | **Platforms:** HackTheBox · TryHackMe · PicoCTF
-
-</div>
-
----
-
-## 📍 Career Roadmap
-
-```
-2024 ──────────────────────────────────────────────────────────── 2027+
- │                                                                    │
- ├─ ✅ eJPT Certified (94%)                                           │
- ├─ ✅ Junior VAPT Engineer @ Cyenetic Solutions                      │
- ├─ ✅ 6th Worldwide CTF (07CTF 2025)                                 │
- ├─ ✅ Best Cyber Security Club Bangladesh 2025                       │
- ├─ ✅ HackerOne Bug Hunt Top 55 Finalist                             │
- │                                                                    │
- ├─ 🔄 NOW: Azure Cloud Security Learning                             │
- ├─ 🔄 NOW: PowerShell Security Automation                            │
- ├─ 🔄 NOW: Advanced Bash Scripting                                   │
- │                                                                    │
- ├─ ⏳ 2026-2027: PNPT Certification                                  │
- ├─ ⏳ 2026-2027: Valid CVE Discovery                                  │
- ├─ ⏳ 2027: OSCP Certification                                       │
- └─ ⏳ 2027+: Senior Penetration Tester / Red Team Lead ─────────────┘
-```
-
----
-
-## 🏅 Certifications
-
-<div align="center">
-
-| Certification | Provider | Status | Score |
-|---|---|---|---|
-| **eJPT** — eLearnSecurity Junior Penetration Tester | INE Security | ✅ Certified | **93%** |
-| **PNPT** — Practical Network Pentester | TCM Security | ⏳ 2026–2027 | — |
-| **OSCP** — Offensive Security Certified Professional | OffSec | ⏳ 2027 | — |
-
-</div>
-
----
-
-## 📚 Security Domains
-
-<div align="center">
-
-```
-Web Application Pentesting    ████████████████████  Expert
-Cryptographic Attacks         ████████████████░░░░  Advanced
-Binary Reverse Engineering    ███████████████░░░░░  Advanced
-Malware Analysis              ████████████████░░░░  Advanced
-Network Forensics             ██████████████░░░░░░  Advanced
-Binary Exploitation (Pwn)     ████████████░░░░░░░░  Intermediate
-Cloud Security (Azure)        ██████░░░░░░░░░░░░░░  Learning
-PowerShell Automation         ██████░░░░░░░░░░░░░░  Learning
-```
-
-</div>
-
----
-
-## 🌟 Leadership & Impact
-
-<div align="center">
-
-```
-┌──────────────────────────────────────────────────────────────┐
-│  🏆 Best Cyber Security Club in Bangladesh 2025              │
-│     RUET Cyber Security Club — Phoenix Summit 2025           │
-├──────────────────────────────────────────────────────────────┤
-│  👥 400+ Students Managed & Mentored                         │
-│  🎯 29+ Professional CTF Challenges Designed                 │
-│  🖥️  Zero-Downtime CTF Infrastructure Deployments            │
-│  📊 4x Club Growth Under Leadership                          │
-│  🎓 Certificate of Excellence — RUET CSE Department         │
-└──────────────────────────────────────────────────────────────┘
-```
-
-</div>
+## Technical Stack
+
+- **Core Languages:** `Python`, `C++17`, `TypeScript`, `SQL`, `C`, `Objective-C`, `Swift`, `Bash`
+- **Testing & Evaluation:** `pytest`, `Vitest`, `Playwright`, `Gherkin`, discriminative benchmarking, regression & state-matrix testing
+- **Engineering & Systems:** `Git`, `GitHub Actions`, `Docker`, `Linux`, `PostgreSQL`, `AppKit`, `IOKit`, `React`, `Next.js`, `Flask`
+- **ML & Security:** `scikit-learn`, `LightGBM`, `PyTorch`, `pandas`, OWASP Top 10, API/Android security testing, `Burp Suite`, `Nmap`, `Wireshark`, `Ghidra`, `radare2`
 
 ---
 
 <div align="center">
-
-### 💬 Let's Connect
-
-*Open to penetration testing opportunities, security research collaborations, bug bounty partnerships, and CTF team invitations.*
-
-[![Email](https://img.shields.io/badge/shoaibbinrashid11@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shoaibbinrashid11@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Shoaib--Bin--Rashid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shoaib-bin-rashid)
-[![HackerOne](https://img.shields.io/badge/r3d__xploit-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/r3d_xploit)
-[![Medium](https://img.shields.io/badge/@shoaibbinrashid11-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@shoaibbinrashid11)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0a2a4a,100:0D1117&height=120&section=footer" width="100%"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Shoaib-Bin-Rashid&show_icons=true&theme=github_dark&hide_border=true&border_radius=12&title_color=10B981&icon_color=10B981&text_color=c9d1d9&bg_color=0d1117&include_all_commits=true" height="170" alt="GitHub Stats"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shoaib-Bin-Rashid&layout=compact&theme=github_dark&hide_border=true&border_radius=12&title_color=10B981&text_color=c9d1d9&bg_color=0d1117&langs_count=8" height="170" alt="Top Languages"/>
 </div>
