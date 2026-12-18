@@ -8,7 +8,7 @@ Final-Year CSE Undergraduate (RUET) · Junior VAPT Engineer @ Cyenetic Solutions
 
 <p>
   <a href="https://github.com/Shoaib-Bin-Rashid/engineering-articles">
-    <img src="https://img.shields.io/badge/Engineering_Articles-6_Guides_+_Brief-10B981?style=for-the-badge" alt="Engineering Articles"/>
+    <img src="https://img.shields.io/badge/Engineering_Articles-8_Guides_+_Brief-10B981?style=for-the-badge" alt="Engineering Articles"/>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/shoaib-bin-rashid">
@@ -56,7 +56,7 @@ I build software, design automated verification harnesses to try to break it, ev
 | [**Security Reporting & QA Showcase**](https://github.com/Shoaib-Bin-Rashid/security-reporting-qa-showcase) | Security Reporting & QA | Python, CVSS v3.1, PDF Gen, Pytest | Client-sanitized VAPT reporting QA engine, CVSS v3.1 calculator, deduplicator, retest verifier, POM QA harness (**57 tests passing**) |
 | [**CTF Evaluation Methodology**](https://github.com/Shoaib-Bin-Rashid/ctf-evaluation-methodology) | Evaluation Engineering | Python, Pytest, CI | Bridges CTF problem setting to AI evaluation: 6-dimension anti-AI rubric, difficulty calibration stats, dual-control harness (**42 tests passing**) |
 | [**Agent Powerpack Skills**](https://github.com/Shoaib-Bin-Rashid/agent-powerpack-skills) | AI Engineering Workflows | Bash, Markdown, Multi-Agent Specs, CI | **`v1.0.0` release**: 6 cross-harness skills (`/teamform`, `/hard-review`, `/ctf-author`, `/ctf-verify`, `/karpathy`, `/apple-design`), **47/47 installer & schema checks passing** |
-| [**Engineering Articles**](https://github.com/Shoaib-Bin-Rashid/engineering-articles) | Technical Writing & Research | Markdown | **6 evidence-backed technical articles** + DNS Data Exfiltration reproducibility & data-leakage audit brief |
+| [**Engineering Articles**](https://github.com/Shoaib-Bin-Rashid/engineering-articles) | Technical Writing & Research | Markdown | **`v1.0.0`**: **8 evidence-backed technical articles** + DNS Data Exfiltration reproducibility & data-leakage audit brief |
 | [**Engineering Design & Debugging Lab**](https://github.com/Shoaib-Bin-Rashid/engineering-design-and-debugging-lab) | System Design, Debugging & DSA | Python, Mermaid, Pytest, CI | **`v1.1.0`**: **12 System Design ADRs** (Mermaid + SLOs) + **15 executable debugging labs** + **14-topic differential-tested DSA oracle** (**60 tests passing**) |
 
 ### Additional Security & Engineering Tooling
