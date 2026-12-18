@@ -48,7 +48,7 @@ I build software, design automated verification harnesses to try to break it, ev
 
 | Repository | Domain | Stack | Verified Highlights |
 | :--- | :--- | :--- | :--- |
-| [**CodeJudge-Lab**](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) | AI Code Evaluation Benchmark | Python, C++17, TypeScript, Docker, CI | **30 original tasks**, **246 automated tests**, **60 candidate implementations** (90/90 discriminative runs verified), rubrics & failure analyses |
+| [**CodeJudge-Lab**](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) | AI Code Evaluation Benchmark | Python, C++17, TypeScript, Docker, CI | **45 original tasks**, **368 automated tests**, **90 candidate implementations** (135/135 discriminative runs verified), rubrics & failure analyses |
 | [**SQL-Systems-Eval-Lab**](https://github.com/Shoaib-Bin-Rashid/sql-systems-eval-lab) | SQL & Data Integrity Eval | SQL, SQLite, Python, Pytest, CI | **15 SQL tasks** (`49` assertions, `31/31` pytest): joins, NULL traps, `EXPLAIN` covering indexes, ACID transfers, multi-tenant SQLi guards |
 | [**QA Acceptance Lab**](https://github.com/Shoaib-Bin-Rashid/qa-acceptance-lab) | QA & Regression Verification | Python, WSGI, Gherkin, Pytest, CI | **54 Gherkin-mapped tests** + deterministic mutation runner catching **15/15 (100%)** injected functional & security regressions |
 | [**ML Leakage Audit Kit**](https://github.com/Shoaib-Bin-Rashid/ml-leakage-audit-kit) | ML Evaluation Integrity | Python (pure stdlib), Pytest, CI | `dropna()` selection-bias auditor, metadata leakage detector, predictor-group K-fold, ECE/Brier calibration collapse guard, SHA-256 manifests (**58 tests passing**) |
