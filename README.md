@@ -7,8 +7,8 @@
 Final-Year CSE Undergraduate (RUET) · Junior VAPT Engineer @ Cyenetic Solutions Ltd. · General Secretary @ RUET Cyber Security Club
 
 <p>
-  <a href="https://github.com/Shoaib-Bin-Rashid/Portfolio-Website">
-    <img src="https://img.shields.io/badge/Portfolio-Portfolio--Website-10B981?style=for-the-badge" alt="Portfolio"/>
+  <a href="https://github.com/Shoaib-Bin-Rashid/engineering-articles">
+    <img src="https://img.shields.io/badge/Engineering_Articles-6_Guides_+_Brief-10B981?style=for-the-badge" alt="Engineering Articles"/>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/shoaib-bin-rashid">
