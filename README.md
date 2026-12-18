@@ -7,8 +7,8 @@
 Final-Year CSE Undergraduate (RUET) · Junior VAPT Engineer @ Cyenetic Solutions Ltd. · General Secretary @ RUET Cyber Security Club
 
 <p>
-  <a href="https://shoaibbinrashid.dev">
-    <img src="https://img.shields.io/badge/Portfolio-shoaibbinrashid.dev-10B981?style=for-the-badge" alt="Portfolio"/>
+  <a href="https://github.com/Shoaib-Bin-Rashid/Portfolio-Website">
+    <img src="https://img.shields.io/badge/Portfolio-Portfolio--Website-10B981?style=for-the-badge" alt="Portfolio"/>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/shoaib-bin-rashid">
@@ -55,7 +55,7 @@ I build software, design automated verification harnesses to try to break it, ev
 | [**MacPulse**](https://github.com/Shoaib-Bin-Rashid/MacPulse) | Native macOS Utility | Objective-C, AppKit, IOKit, Universal DMG | Event-driven keep-awake utility (`v1.0.0` release); **3,840 power states verified** (`15,360` checks), **86/86 QA checks**, `15.8 MiB` RSS / `0.0%` idle CPU |
 | [**Security Reporting & QA Showcase**](https://github.com/Shoaib-Bin-Rashid/security-reporting-qa-showcase) | Security Reporting & QA | Python, CVSS v3.1, PDF Gen, Pytest | Client-sanitized VAPT reporting QA engine, CVSS v3.1 calculator, deduplicator, retest verifier, POM QA harness (**57 tests passing**) |
 | [**CTF Evaluation Methodology**](https://github.com/Shoaib-Bin-Rashid/ctf-evaluation-methodology) | Evaluation Engineering | Python, Pytest, CI | Bridges CTF problem setting to AI evaluation: 6-dimension anti-AI rubric, difficulty calibration stats, dual-control harness (**42 tests passing**) |
-| [**Agent Powerpack Skills**](https://github.com/Shoaib-Bin-Rashid/agent-powerpack-skills) | AI Engineering Workflows | Bash, Markdown, Multi-Agent Specs | `/teamform` parallel write-isolated orchestration and `/hard-review` read-only adversarial code audit against Git baselines |
+| [**Agent Powerpack Skills**](https://github.com/Shoaib-Bin-Rashid/agent-powerpack-skills) | AI Engineering Workflows | Bash, Markdown, Multi-Agent Specs, CI | **`v1.0.0` release**: 6 cross-harness skills (`/teamform`, `/hard-review`, `/ctf-author`, `/ctf-verify`, `/karpathy`, `/apple-design`), **47/47 installer & schema checks passing** |
 | [**Engineering Articles**](https://github.com/Shoaib-Bin-Rashid/engineering-articles) | Technical Writing & Research | Markdown | **6 evidence-backed technical articles** + DNS Data Exfiltration reproducibility & data-leakage audit brief |
 | [**Engineering Design & Debugging Lab**](https://github.com/Shoaib-Bin-Rashid/engineering-design-and-debugging-lab) | System Design & Debugging | Python, Mermaid, Pytest, CI | **12 System Design ADRs** (Mermaid + SLOs + failure tables) + **15 executable debugging/postmortem labs** (**46 tests passing**) |
 
