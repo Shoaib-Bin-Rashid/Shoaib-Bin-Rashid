@@ -70,13 +70,14 @@ I build software, design automated verification harnesses to try to break it, ev
 ## Professional Experience & Research
 
 - **Junior VAPT Engineer (Part-time) — Cyenetic Solutions Ltd.** *(Apr 2025 – Present)*
-  Completed 5+ client security assessments across web applications, REST APIs, Android apps, and browser environments; authored evidence-backed remediation reports and verified fixes via repeatable retesting.
+  Completed 11+ client security assessments across web applications, REST APIs, Android apps, and browser environments; authored evidence-backed remediation reports and verified fixes via repeatable retesting.
 - **Cybersecurity Intern — G8ICT Limited** *(2026)*
   Completed RUET industrial attachment within the internship and authored a security governance framework proposal informed by ISO/IEC 27001 and FAIR.
 - **Undergraduate ML Security Research — RUET CSE** *(Active B.Sc. Thesis; Progress Report Submitted)*
   Audited **557,842 flow records** (`BCCC-CIC-Bell-DNS-2024`), exposed a **33.64% `dropna()` selection bias**, built 7 reproducible baseline pipelines with predictor-group cross-validation, and benchmarked edge feature budgets.
 - **General Secretary — RUET Cyber Security Club (RCSC)** *(Jan 2026 – Present)*
   Directs workshops, national CTF teams, and technical problem setting; previously CTF & Training Programs Lead (2024–2025).
+- **AI-Assisted Development Disclosure:** Selected benchmark and evaluation repositories were built as independent AI-assisted engineering sprints where Shoaib directed architecture, specifications, invariants, and empirical test verification.
 
 ---
 
