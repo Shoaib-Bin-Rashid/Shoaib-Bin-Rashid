@@ -2,9 +2,9 @@
 
 # Shoaib Bin Rashid (`R3D_XplOiT`)
 
-**Junior VAPT Engineer (part-time) | Application Security, Test Automation & Code Evaluation**
+**Junior VAPT Engineer | Cybersecurity, Software Engineering & Quality Assurance**
 
-Final-Semester CSE Undergraduate (RUET) · Junior VAPT Engineer (part-time) @ Cyenetic Solutions Ltd. · General Secretary @ RUET Cyber Security Club
+Final-Semester CSE Undergraduate (RUET) · Junior VAPT Engineer @ Cyenetic Solutions Ltd. · General Secretary @ RUET Cyber Security Club
 
 <p>
   <a href="https://github.com/Shoaib-Bin-Rashid/engineering-articles">
@@ -38,7 +38,7 @@ I build software, design automated verification harnesses to try to break it, ev
 
 - **AI Code Evaluation & Benchmarking:** Multi-language task authoring, reference implementations, discriminative test suites, grading rubrics, and subtle failure analysis (`Python`, `C++17`, `TypeScript`).
 - **QA & Test Automation:** Playwright + Pytest Page Object Model suites, exhaustive state-matrix testing, Gherkin acceptance specifications, and CI verification.
-- **Application Security (VAPT):** Part-time Junior VAPT Engineer contributing to authorized web, API, browser, Android and iOS security assessments and remediation retests.
+- **Application Security (VAPT):** Junior VAPT Engineer contributing to authorized web, API, browser, Android and iOS security assessments and remediation retests.
 - **Systems & Product Engineering:** Native macOS utilities (`Objective-C`, `AppKit`, `IOKit`, `Swift 6`) and offline-first full-stack applications (`TypeScript`, `React`, `Next.js`, `PostgreSQL`).
 - **ML Security Research:** Undergraduate B.Sc. thesis in progress on machine-learning detection of DNS data exfiltration (unpublished).
 
@@ -70,7 +70,7 @@ I build software, design automated verification harnesses to try to break it, ev
 
 ## Professional Experience & Research
 
-- **Junior VAPT Engineer (Part-time) — Cyenetic Solutions Ltd.** *(Nov 2023 – Present)*
+- **Junior VAPT Engineer — Cyenetic Solutions Ltd.** *(Nov 2023 – Present)*
   Contributed to authorized security assessments for 12+ clients across web applications, APIs, browser products, Android and iOS apps; took part in remediation retests on the engagements that included them.
 - **Intern, Cybersecurity and Security Governance — G8ICT Limited** *(Mar 2026, six months)*
   Worked on security governance and secure development architecture; drafted a governance proposal referencing ISO/IEC 27001 and FAIR.
@@ -78,7 +78,7 @@ I build software, design automated verification harnesses to try to break it, ev
   Machine-learning detection of DNS data exfiltration on the exfiltration subset of `BCCC-CIC-Bell-DNS-2024` (557,842 flow records). No results are claimed yet.
 - **General Secretary — RUET Cyber Security Club (RCSC)** *(Jan 2026 – Present)*
   With the organizing team, ran the 12-hour national preliminary round of RUET CSE Fest CTF 2027 (250+ teams, 1,000+ participants, 81 challenges; organizer figures). Delivered 40+ security training sessions; previously CTF and Training Lead.
-- **AI-Assisted Development Disclosure:** Selected benchmark and evaluation repositories were built as independent AI-assisted engineering sprints where Shoaib directed architecture, specifications, invariants, and empirical test verification.
+- **AI-Assisted Development Disclosure:** The project repositories listed here were built as independent AI-assisted engineering work where Shoaib directed architecture, specifications, invariants, and empirical test verification.
 
 ---
 
@@ -93,6 +93,7 @@ I build software, design automated verification harnesses to try to break it, ev
 | **07CTF — 6th Place** *(Team)* | International | 2025 |
 | **H4ckc0n CTF — 10th Place** *(Team)* | International | 2025 |
 | **BrunnerCTF — 32nd Place** *(Team)* | International | 2025 |
+| **CTFtime 2025 — 10th in Bangladesh** *(Team [OSAM_z3r0day](https://ctftime.org/team/364108/))* | CTFtime country ranking | 2025 |
 | **RUET CSE Certificate of Excellence** | Dept. of CSE, RUET | 2025 |
 
 ---
