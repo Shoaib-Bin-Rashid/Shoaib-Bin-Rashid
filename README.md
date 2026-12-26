@@ -71,7 +71,7 @@ I build software, design automated verification harnesses to try to break it, ev
 ## Professional Experience & Research
 
 - **Junior VAPT Engineer (Part-time) — Cyenetic Solutions Ltd.** *(Apr 2025 – Present)*
-  Completed 11+ client security assessments across web applications, REST APIs, Android apps, and browser environments; authored evidence-backed remediation reports and verified fixes via repeatable retesting.
+  Completed 12+ client security assessments across web applications, REST APIs, Android apps, and browser environments; authored evidence-backed remediation reports and verified fixes via repeatable retesting.
 - **Cybersecurity Intern — G8ICT Limited** *(2026)*
   Completed RUET industrial attachment within the internship and authored a security governance framework proposal informed by ISO/IEC 27001 and FAIR.
 - **Undergraduate ML Security Research — RUET CSE** *(Active B.Sc. Thesis; Progress Report Submitted)*
